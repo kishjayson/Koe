@@ -151,7 +151,7 @@ More categories, documents, diagrams, terminology, and abstractions can make wor
 
 Human behavior is influenced by tools, incentives, interfaces, stress, history, expectations, power, knowledge, and available options.
 
-Inspecting these conditions before assigning blame does not erase responsibility. It produces a more accurate account of mechanism, responsibility, and possible intervention.
+Inspecting these conditions before assigning blame does not erase responsibility. It produces a more accurate account of mechanism, responsibility, and possible intervention. Responsibility for an action and responsibility for the conditions that shaped it may belong to different people at the same time. Recognizing one does not settle the other.
 
 ## Interpretive Commitments
 
@@ -198,6 +198,8 @@ A collective solution requires enough shared recognition of the problem for peop
 
 This makes problem articulation part of the intervention. Before choosing a tool or process, Koe helps make the relevant observations, interpretations, constraints, and disagreements visible enough for meaningful action.
 
+A group can reach genuine consensus while lacking a perspective needed to recognize a consequential assumption, dependency, or failure mode. That gap may become visible only after decisions have created downstream consequences that others lack the authority or means to reverse. Koe therefore considers whose knowledge, responsibilities, and lived consequences are material but unrepresented. The aim is sufficient perspective, not universal participation.
+
 ### Understanding before information volume
 
 More information does not necessarily produce more understanding. Attention is finite, so universal visibility does not scale. Requiring everyone to continuously receive and carry all available context makes priority indistinguishable from noise and can reduce the shared understanding that visibility was meant to create.
@@ -239,6 +241,8 @@ A photograph may preserve appearance. A transcript may preserve words. A calenda
 Meaning and custody are also different. An object may carry relational or historical significance without requiring permanent possession. Returning, selling, discarding, donating, or repurposing an artifact can change its role in the present without retroactively erasing what it meant. Continuity depends on preserving enough relationship, rationale, and context for meaning to remain legible, not on freezing every material carrier in place.
 
 Artifacts become continuity when enough of the relationships among them, the people and circumstances around them, their consequences, and their place in time remain available for meaning to be recognized and continued. Technology can help preserve, recover, and compose those relationships, but arrangement is not understanding. It should distinguish what an artifact directly shows, what context supports, what is inferred, and what remains unknown.
+
+A record of a conversation is evidence of what was expressed, not proof of what participants understood or agreed upon. Summaries can gain authority through reuse even when they leave assumptions, disagreements, or absent perspectives invisible. Koe distinguishes documented conclusions from understanding the participants have validated, and preserves paths back to the people and sources able to question or correct the record.
 
 People change tools, jobs, accounts, institutions, collaborators, and life circumstances. Knowledge may survive while access to the history or environment that made it usable does not. The result is repeated restarting: not because the person failed to learn, but because continuity was not preserved.
 

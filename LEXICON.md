@@ -127,6 +127,9 @@ Knowing where one is, what matters, and how to proceed. Koe also uses the word f
 **Orientation checking**  
 Briefly examining whether an exploration or course of action still serves its underlying purpose. It distinguishes productive discovery and deliberate changes in direction from unnoticed drift. The aim is to preserve awareness and choice, not prevent tangents, enforce focus, or interrupt nonlinear thinking.
 
+**Perspective gap**  
+A materially relevant way of understanding a problem that is absent from a discussion or decision. A group may agree sincerely while remaining unaware of a consequential assumption or downstream effect. Closing the gap does not require everyone to participate in everything.
+
 **Prosody**  
 The pitch, rhythm, stress, intonation, and pauses in speech that help convey meaning beyond the words themselves.
 
@@ -135,6 +138,9 @@ Where information or an artifact came from and how it developed. It helps others
 
 **Psychological safety**  
 A condition in which people can ask questions, raise concerns, or admit uncertainty without expecting humiliation or punishment.
+
+**Record authority**  
+The weight a document, transcript, or summary acquires when people rely on it as an account of what happened or was agreed. That authority may exceed what the record establishes, especially when assumptions, disagreements, or missing perspectives are omitted.
 
 **Recursive**  
 Returning to earlier steps or ideas as part of the same process. Thought can be recursive when later insights reshape earlier understanding.
@@ -162,6 +168,9 @@ Making the context, relationships, examples, and reasoning behind a compact expr
 
 **Serialization**  
 Putting something into a sequence. Koe uses the term for turning an understanding that may be simultaneous or relational into words presented one after another. This includes choosing where to begin, ordering dependencies, and supplying the context an audience needs. Difficulty serializing does not by itself establish difficulty understanding; see modeling and self-monitoring.
+
+**Shared recognition**  
+Enough common orientation for people to see where their understandings agree or differ and coordinate without requiring identical interpretations. Agreement among those present does not establish that all material perspectives were represented.
 
 **Situated**  
 Shaped by a particular person's circumstances, experience, and perspective rather than assumed to be universal.
