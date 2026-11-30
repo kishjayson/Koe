@@ -99,6 +99,8 @@ Information may be present, searchable, or visible without becoming understood, 
 
 Shared understanding does not require identical interpretation. It requires enough common orientation for differences to become visible and for people to coordinate without pretending those differences have disappeared. Technology may preserve threads, reveal gaps, and reduce re-explanation. It cannot manufacture trust, psychological safety, or human alignment.
 
+Noticing a change in tone or behavior is not the same as knowing what it means or what action is expected. Asking for clarification may be an attempt to establish the conditions for responsible participation, not evidence of avoidance or unwillingness to act. Explicit plans, boundaries, and responsibilities can reduce the cost of inference, while coordination among relevant people need not turn every difficult relationship conversation into a group discussion.
+
 ### Relationships carry meaning
 
 Many things become understandable only in relation to other things.
