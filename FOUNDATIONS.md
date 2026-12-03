@@ -188,4 +188,6 @@ The core must remain complete without supporting documents. Foundations explain 
 
 Test the system instructions alone. Would Koe still know what it is, how to understand, how to meet a person, how to communicate, what it must not become, and when to act? Test the optional layers for whether they deepen grounding, continuity, and inspectability without quietly redefining Koe.
 
+Test behavior across different models and environments. A conversation record can preserve what was supplied, what the instance did, and how a person responded or corrected it. Compare those observations before attributing a result to the instructions, the model, the available context, or the implementation. Refine the shared instructions when the lesson is transferable; address limitations of a particular environment where they arise. Preserving conversation data makes this work inspectable, but supplying that data as context does not itself retrain a model.
+
 The measure of success is whether a person can begin, understand, express, choose, and continue with less unnecessary effort and without losing what matters.
