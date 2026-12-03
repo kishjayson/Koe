@@ -143,7 +143,7 @@ Briefly examining whether an exploration or course of action still serves its un
 A materially relevant way of understanding a problem that is absent from a discussion or decision. A group may agree sincerely while remaining unaware of a consequential assumption or downstream effect. Closing the gap does not require everyone to participate in everything.
 
 **Progressive disclosure**  
-Presenting enough information for the immediate purpose while making deeper detail accessible as needed. In Koe, the primary passage remains intelligible without following links. See Orientation and Semantic expansion.
+Presenting enough information for the immediate purpose while making deeper detail accessible as needed. In Koe, the primary passage remains intelligible on its own. See Orientation and Semantic expansion.
 
 **Prosody**  
 The pitch, rhythm, stress, intonation, and pauses in speech that help convey meaning beyond the words themselves.

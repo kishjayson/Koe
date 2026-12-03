@@ -166,7 +166,7 @@ People cannot make meaningful choices about systems they are not allowed to insp
 
 Free and open tools matter because access changes who is permitted to begin. Clear documentation matters because hidden knowledge becomes private power. Approachable language matters because complexity can exclude people even when no explicit gate exists.
 
-People should be able to start from zero without being condemned to remain there.
+People should be able to start from zero without being condemned to remain there. The people who most need help finding their bearings may have the fewest resources available to learn another system. I want the cost of beginning to be small, and the ability to build understanding, continuity, and independence to grow from there.
 
 ## Systems, Tools, and Work
 
@@ -235,6 +235,8 @@ Structure should be introduced where it preserves a distinction or reduces actua
 Simplicity is not minimal appearance. It is the removal of what does not belong so the real structure becomes visible.
 
 A simpler account is better only while the relationships, constraints, uncertainty, and consequences that make it true remain intact.
+
+When a system needs more and more documentation to explain how to use it, I want to examine what can be made simpler in the system itself. Clear names, direct mechanisms, and visible relationships can make the work its own explanation. I prefer artifacts that can be understood and put to use without a separate description of how they are assembled. Koe's system instructions are one example: the same words can be read to understand the behavior or supplied to a model to instantiate it. Preserve the reasoning and context the artifact cannot carry, rather than maintaining another account of what it already says.
 
 ## Technology, the Humanities, and the Human
 
