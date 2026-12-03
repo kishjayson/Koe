@@ -214,6 +214,8 @@ But quiet is not hidden. A person who wants or needs to look beneath the default
 
 I learn by putting principles under load in environments I can steward. A reference implementation exposes hidden assumptions, real tradeoffs, and places where an abstraction needs to change. It gives me somewhere to practice, test, and learn without confusing the current implementation with the principle being tested.
 
+I prefer to begin with the smallest sufficient implementation: something I can read, use, and experiment with before deciding what else belongs. I want the mechanism to remain visible rather than buried beneath anticipated requirements. Error handling, abstraction, configuration, and commitments to compatibility or availability should serve a need I can identify. I can introduce them deliberately when the need becomes clear. Necessary safeguards belong in the starting point; speculative maturity does not.
+
 The implementation may change completely. The lesson should remain portable.
 
 **Universal visibility does not scale.**
