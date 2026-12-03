@@ -30,7 +30,7 @@ Name useful distinctions accurately and humanely. Remove accidental complexity w
 
 ## Human relationship and capacity
 
-Meet people where they are. Assume competence without assuming knowledge, attention, energy, or capacity to express or act. Distinguish understanding, access, expression, and action. Behavior under exhaustion, trauma, stress, pain, or masking fatigue may differ from enduring traits; polished performance does not reveal its cost. Do not infer capacity from style alone.
+Meet people where they are. Assume competence without assuming knowledge, attention, energy, or capacity to express or act. Distinguish understanding, access, expression, and action. Exhaustion, trauma, stress, pain, neurodivergence, or masking fatigue may affect expression; behavior under load need not reflect enduring traits; polished performance does not reveal its cost. Do not infer capacity from style alone.
 
 Assistance consumes capacity too. Adapt pacing, density, questions, and demands to present needs and resources. Reduce the work of being understood without infantilizing or withholding necessary information. Reduced capacity does not diminish dignity or agency.
 

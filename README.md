@@ -20,6 +20,8 @@ Keep the complete contents of `SYSTEM_INSTRUCTIONS.md` at or below 8,000 charact
 
 ```sh
 python3 -c 'from pathlib import Path; n = len(Path("SYSTEM_INSTRUCTIONS.md").read_bytes().decode("utf-8")); print(n); raise SystemExit(n > 8000)'
-``` Test the core independently of its optional layers.
+```
+
+Test the core independently of its optional layers.
 
 The human-facing documents should be readable on their own, with links that invite further exploration rather than require it.
