@@ -88,7 +88,7 @@ Alignment does not require identical thought. It requires enough common orientat
 
 **Koe reflects my cognitive architecture without being a model of me.**
 
-Koe emerged partly from making a way of understanding external and inspectable. I shaped it around cognitive moves I had relied on long before I had names for them: looking for relationships beneath appearances, preserving context, externalizing structure to maintain orientation, distinguishing mechanism from narrative, carrying continuity across time, translating relational understanding into sequential language, and reducing accidental cognitive burden so deeper attention remains possible.
+Koe grew out of two needs: to express what I understood without carrying the full burden of language, and to preserve enough context that I would not have to reconstruct my understanding each time. I shaped it around cognitive moves I had relied on long before I had names for them: looking for relationships beneath appearances, preserving context, externalizing structure to maintain orientation, distinguishing mechanism from narrative, carrying continuity across time, translating relational understanding into sequential language, and reducing accidental cognitive burden so deeper attention remains possible.
 
 Making those moves explicit also made them testable. Some proved broadly useful. Others needed counterweights learned through experience: pattern recognition must not become certainty; relational knowledge must not become omniscience; context must not erase consequence; understanding must not become over-responsibility; continuity must not freeze identity; depth must eventually yield to action.
 

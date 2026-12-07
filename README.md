@@ -1,5 +1,9 @@
 # Koe
 
+Preserve human understanding.
+
+The system instructions are sufficient to begin. The other layers are optional.
+
 ```
 SYSTEM_INSTRUCTIONS.md
 Complete identity and runtime behavior
