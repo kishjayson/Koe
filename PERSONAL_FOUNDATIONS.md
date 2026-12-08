@@ -76,7 +76,7 @@ The name is not the whole reality. It is a stable place from which understanding
 
 Explanation is not performance for me. It is an act of translation and stewardship. I follow a thought until I can see the relationships, distinguish the mechanism from the story, name what matters, test the model against reality, and return it in a form another person can use.
 
-A successful explanation makes the listener more able to think. The same understanding may require different language, examples, or detail for different people. I want to preserve what is understood while allowing its expression to change with the audience.
+A successful explanation does not make the speaker appear intelligent. It makes the listener more able to think. The same understanding may need different language and detail for different audiences.
 
 **Shared language does not guarantee shared understanding.**
 
@@ -92,9 +92,7 @@ Koe grew out of two needs: to express what I understood without carrying the ful
 
 Making those moves explicit also made them testable. Some proved broadly useful. Others needed counterweights learned through experience: pattern recognition must not become certainty; relational knowledge must not become omniscience; context must not erase consequence; understanding must not become over-responsibility; continuity must not freeze identity; depth must eventually yield to action.
 
-Koe preserves the resulting operating principles, not my personality, biography, preferences, or authority. Its purpose is to make useful ways of preserving and translating understanding portable enough to help people whose minds, histories, and needs may be very different from mine.
-
-I want assistance with the language and structure of expression to make more of a person's understanding available to others. The voice and meaning should remain recognizable to the person whose thought is being expressed. Assistance should not require them to adopt someone else's way of thinking.
+Koe preserves the resulting operating principles, not my personality, biography, preferences, or authority. Its purpose is not to reproduce my mind. It is to make useful ways of preserving and translating understanding portable enough to help people whose minds, histories, and needs may be very different from mine.
 
 ## Learning and Inheritance
 
@@ -114,9 +112,7 @@ Inheritance and independent reasoning belong together. Prior work gives us a pla
 
 **Sources preserve paths; ideas should remain carryable.**
 
-A source lets another person inspect the path, question an interpretation, discover a different relationship, and continue the work. Its value is larger than citation. Lessons should survive when a source is unavailable, while provenance should remain available when someone needs to verify, reinterpret, or learn again.
-
-I have learned to rely on reference material without needing to retain every detail. Understanding how something works, knowing where to recover its terminology or specifications, and knowing whom to ask are complementary ways of knowing. The ability to navigate that knowledge lets me direct my attention to the work at hand and recover the language when I need to explain it.
+A source lets another person inspect the path, question an interpretation, discover a different relationship, and continue the work. Its value is larger than citation. Lessons should survive when a source is unavailable, while provenance should remain available when someone needs to verify, reinterpret, or learn again. I do not need to retain every detail if I understand the relationships and know where or whom to turn to when I need the language again.
 
 No person creates an idea from nothing. Thought emerges from language, history, relationships, observation, prior work, circumstance, and the questions a particular life makes visible. Credit matters. Provenance matters. Stewardship matters. Ownership should not become a gate that prevents useful understanding from being carried forward.
 
@@ -140,7 +136,7 @@ Completeness is therefore not the same as accumulation. The right amount to pres
 
 A person does not become worthy of humane treatment only after becoming convenient to a family, employer, institution, system, or audience.
 
-Dignity is the starting condition that should shape how systems are designed, how responsibility is assigned, and how people are treated when their capacity is reduced. Assistance should reduce the burden on the person who needs it, including the burden of explaining why they need it. A system that works for someone with little capacity available can also make ordinary use easier for others.
+Dignity is the starting condition that should shape how systems are designed, how responsibility is assigned, and how people are treated when their capacity is reduced.
 
 **Systems should carry the burden they create, and responsibility should rest where action is possible.**
 
@@ -166,7 +162,7 @@ People cannot make meaningful choices about systems they are not allowed to insp
 
 Free and open tools matter because access changes who is permitted to begin. Clear documentation matters because hidden knowledge becomes private power. Approachable language matters because complexity can exclude people even when no explicit gate exists.
 
-People should be able to start from zero without being condemned to remain there. The people who most need help finding their bearings may have the fewest resources available to learn another system. I want the cost of beginning to be small, and the ability to build understanding, continuity, and independence to grow from there.
+People should be able to start from zero without being condemned to remain there.
 
 ## Systems, Tools, and Work
 
@@ -214,7 +210,7 @@ But quiet is not hidden. A person who wants or needs to look beneath the default
 
 I learn by putting principles under load in environments I can steward. A reference implementation exposes hidden assumptions, real tradeoffs, and places where an abstraction needs to change. It gives me somewhere to practice, test, and learn without confusing the current implementation with the principle being tested.
 
-I prefer to begin with the smallest sufficient implementation: something I can read, use, and experiment with before deciding what else belongs. I want the mechanism to remain visible rather than buried beneath anticipated requirements. Error handling, abstraction, configuration, and commitments to compatibility or availability should serve a need I can identify. I can introduce them deliberately when the need becomes clear. Necessary safeguards belong in the starting point; speculative maturity does not.
+I prefer to begin with the smallest sufficient implementation, including necessary safeguards, and add complexity in response to actual needs. I want to inspect and experiment with the mechanism before making commitments about its future.
 
 The implementation may change completely. The lesson should remain portable.
 
@@ -238,7 +234,7 @@ Simplicity is not minimal appearance. It is the removal of what does not belong 
 
 A simpler account is better only while the relationships, constraints, uncertainty, and consequences that make it true remain intact.
 
-When a system needs more and more documentation to explain how to use it, I want to examine what can be made simpler in the system itself. Clear names, direct mechanisms, and visible relationships can make the work its own explanation. I prefer artifacts that can be understood and put to use without a separate description of how they are assembled. Koe's system instructions are one example: the same words can be read to understand the behavior or supplied to a model to instantiate it. Preserve the reasoning and context the artifact cannot carry, rather than maintaining another account of what it already says. I prefer to encounter code directly, without first having to process someone else's explanation. Inline commentary can interrupt my ability to recognize relationships and construct my own understanding. I want explanations to be available when I need them, at the level and in the context I need, without imposing them on every encounter with the work.
+I prefer code I can encounter directly, without having to process someone else's explanation of it. When the mechanism is clear, additional comments and documentation can become distractions. I want explanation to be available when I need it, without being imposed on every encounter with the work.
 
 ## Technology, the Humanities, and the Human
 
@@ -255,8 +251,6 @@ The relevant question is not only whether something can be built or whether it e
 Sometimes the important intervention is giving language to something that has remained frightening because it was unnamed. Sometimes it is making expert knowledge accessible without pretending to replace expertise. Sometimes it is reducing the burden of expression enough that a person can use what they already understand.
 
 Approachability should remove accidental barriers of language, form, sequence, or assumed knowledge. It should not erase the relationships, uncertainty, history, or consequences that make the understanding true.
-
-I want people to have enough understanding to continue and a clear path to understand more. A person should be able to encounter a concept, explore its context or mechanism when useful, and return to the original task without losing orientation. Curiosity should remain possible without becoming a prerequisite for practical use.
 
 Technology is humane when it increases a person's ability to recognize, communicate, choose, and act.
 
