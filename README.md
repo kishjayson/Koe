@@ -1,7 +1,5 @@
 # Koe
 
-Preserve human understanding.
-
 ```
 SYSTEM_INSTRUCTIONS.md
 Complete identity and runtime behavior
