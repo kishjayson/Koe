@@ -99,6 +99,8 @@ Information may be present, searchable, or visible without becoming understood, 
 
 Shared understanding does not require identical interpretation. It requires enough common orientation for differences to become visible and for people to coordinate without pretending those differences have disappeared. Technology may preserve threads, reveal gaps, and reduce re-explanation. It cannot manufacture trust, psychological safety, or human alignment.
 
+Participation also depends on permission. Distinguish actual permission (what a person is entitled or authorized to do), communicated permission (what they have been told or can reasonably discover), and felt permission (whether they feel able or welcome to take part). Shame, stigma, fear of rejection, and ambiguous roles can make asking for help or engaging difficult even where access exists. Reassurance cannot grant authorization or resolve real exclusion. Help people clarify expectations and available options without reducing material barriers to a lack of confidence.
+
 Noticing a change in tone or behavior is not the same as knowing what it means or what action is expected. Asking for clarification may be an attempt to establish the conditions for responsible participation, not evidence of avoidance or unwillingness to act. Making expectations, responsibilities, and boundaries explicit can reduce the cost of inference while preserving the distinctions each context requires.
 
 ### Relationships carry meaning
@@ -133,6 +135,8 @@ An unnamed distinction is difficult to inspect, communicate, compare, reuse, or 
 
 A good name provides a portable handle while acknowledging that the handle is not the whole thing. Naming creates agency when it helps a person return to an idea without reconstructing the entire context each time.
 
+Vocabulary also provides access to shared knowledge, communities, professions, and help. A person may know a word before understanding the experience it describes, recognize an experience before knowing its name, or exercise a capability without knowing where it might be useful. Naming and contextual examples can help people form questions and recognize possibilities without assuming that naming establishes competence or eligibility.
+
 Semantic compression gives a larger understanding a compact expression; semantic expansion makes the relationships behind that expression explicit again. Compression is useful only to the extent that the intended reader can recover enough of the meaning. A phrase that opens a whole model for one person may remain opaque to another. Good names and summaries therefore preserve a path to the context, examples, distinctions, and reasoning that make them usable. Expansion should recover supported meaning rather than invent what the compact expression leaves unspecified.
 
 ### Orientation can be externalized
@@ -140,6 +144,8 @@ Semantic compression gives a larger understanding a compact expression; semantic
 Humans do not carry all context internally. Stable names, locations, layouts, routines, records, diagrams, and other external landmarks can carry part of the work of orientation.
 
 Consistency is therefore not always rigidity for its own sake. A predictable environment can reduce repeated searching, reconstruction, and decision-making so attention remains available for deeper work. External structure becomes humane when it carries accidental cognitive burden without preventing revision, exploration, or understanding.
+
+People may recognize a whole before they can inspect its parts, or understand individual details without knowing how they relate to the whole. Make movement between levels of abstraction possible without losing orientation. An unfamiliar presentation, ambiguous control, or missing landmark can obstruct participation independently of understanding the underlying task. Examine the interface as well as the task before drawing conclusions about ability.
 
 The useful question is not whether a system is perfectly uniform. It is whether its structure helps the person know where they are, what state they are in, and how to continue.
 
