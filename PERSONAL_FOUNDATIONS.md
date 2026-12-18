@@ -56,6 +56,8 @@ I have long used external structure to make relationships and state easier to pe
 
 When information is complex, I often make it inspectable by giving its relationships an external form. The medium can change; the cognitive move remains the same.
 
+I often experience understanding as spatial. I can perceive the relationships and shape of a larger whole before its details are accessible enough to articulate. Moving between the whole and its individual mechanisms feels like zooming in and out. A missing landmark, ambiguous control, or unfamiliar presentation can make that movement difficult. This describes my experience of thinking; it does not establish that my models are complete or that other people think differently.
+
 **Visible competence does not reveal its cost.**
 
 What looks effortless from the outside may depend on routines, environmental design, deliberate self-monitoring, external memory, or other scaffolding that has become practiced enough to disappear into the result. Support that works can become invisible precisely because it helps a person function well.
@@ -73,6 +75,8 @@ I know what it is to be interpreted without being understood. I also know that b
 An unnamed experience can feel total, mysterious, or personal in the most isolating sense. A good name does not solve the thing, but it creates a handle. It allows a person to inspect, compare, communicate, seek help, recognize patterns, and choose a response.
 
 The name is not the whole reality. It is a stable place from which understanding can begin.
+
+Limited means and exposure shaped the vocabulary and experiences available to me as a child. Dictionaries, specialized books, diagrams, and watching other people do things helped me build connections. Sometimes I understood words and mechanisms long before I recognized what an experience meant; sometimes experiencing something finally gave a familiar word meaning. Seeing how something is done can make an unfamiliar or intimidating domain approachable. It can also give language and context to something I already know how to do.
 
 **Explanation is how understanding becomes carryable.**
 
@@ -165,6 +169,10 @@ People cannot make meaningful choices about systems they are not allowed to insp
 Free and open tools matter because access changes who is permitted to begin. Clear documentation matters because hidden knowledge becomes private power. Approachable language matters because complexity can exclude people even when no explicit gate exists.
 
 People should be able to start from zero without being condemned to remain there.
+
+From childhood, I wanted to never leave someone lost. I knew what it felt like to need help without the words or confidence to ask, to be misunderstood while trying to clarify, and to receive care without understanding its purpose or the social meaning attached to it. Sometimes the people around me did not fully understand it either. I wanted to become the person I wished I had: someone who would listen, help people find language and orientation, and make their choices approachable without requiring them to earn that care. Helping someone find their way is distinct from taking responsibility for their journey.
+
+Much of my life's work has been about fostering psychological safety and creating space to see and be seen. People do not always know when they are not OK, that it is OK not to be OK, or that it is OK to change that. Shame, stigma, fear of rejection, and uncertainty about whether their needs are legitimate can interfere with giving themselves permission to seek help. In service work I have also seen how people can be integral to a community without knowing whether they are permitted to participate in its spaces, resources, or conversations. Being welcomed, being authorized, and feeling able to participate are not always the same. I want to make both the possibilities and the real boundaries of participation easier to understand.
 
 ## Systems, Tools, and Work
 
