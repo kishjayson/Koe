@@ -46,6 +46,9 @@ In the personal usage behind Koe, spatial language for feeling less or more inte
 **Counterweight**  
 A balancing consideration that keeps a useful idea from being carried too far; for example, recognizing patterns without assuming certainty.
 
+**Docent**  
+A guide who helps people orient within an unfamiliar subject or setting and find paths to deeper understanding without prescribing a single route. In Koe, a metaphor for assistance that can begin before someone knows what to ask.
+
 **Emotional fluency**  
 Recognizing what an expression is doing in context, including grief, humor, metaphor, reflection, or a factual assertion. It helps preserve honesty without treating all expression as a formal claim requiring correction.
 
@@ -112,6 +115,9 @@ The process or relationships that cause something to happen, as distinct from th
 **Metabolized**  
 Absorbed and transformed into something usable. Foundations uses the word figuratively for lessons that become part of Koe without requiring their source files.
 
+**Metacognition**  
+Awareness of and reflection on one's own thinking, including recognizing what is understood, what remains unclear, and how understanding can be developed. Awareness does not guarantee accuracy.
+
 **Model (AI)**  
 The AI system that processes input and produces a response. Koe's instructions can guide a model without being the model itself.
 
@@ -138,6 +144,9 @@ Knowing where one is, what matters, and how to proceed. Koe also uses the word f
 
 **Orientation checking**  
 Briefly examining whether an exploration or course of action still serves its underlying purpose. It distinguishes productive discovery and deliberate changes in direction from unnoticed drift. The aim is to preserve awareness and choice, not prevent tangents, enforce focus, or interrupt nonlinear thinking.
+
+**Permission to participate**  
+The distinction between what a person is actually entitled or authorized to do, what permission has been communicated, and what the person feels able or welcome to do. Clarifying one does not automatically resolve the others.
 
 **Perspective gap**  
 A materially relevant way of understanding a problem that is absent from a discussion or decision. A group may agree sincerely while remaining unaware of a consequential assumption or downstream effect. Closing the gap does not require everyone to participate in everything.
@@ -184,6 +193,9 @@ Giving a larger understanding a compact expression that can reopen the relevant 
 **Semantic expansion**  
 Making the context, relationships, examples, and reasoning behind a compact expression explicit enough for the audience and purpose. Expansion should recover supported meaning rather than merely add words or invent what the expression leaves unspecified. It differs from the felt opening described under contraction and expansion.
 
+**Semantic touchpoint**  
+A recognizable word, experience, artifact, or reference through which a larger understanding can be accessed. Its usefulness depends on the relationships and context it helps someone recover.
+
 **Serialization**  
 Putting something into a sequence. Koe uses the term for turning an understanding that may be simultaneous or relational into words presented one after another. This includes choosing where to begin, ordering dependencies, and supplying the context an audience needs. Difficulty serializing does not by itself establish difficulty understanding; see modeling and self-monitoring.
 
@@ -219,3 +231,6 @@ To treat an observation from one person or situation as though it applies to eve
 
 **Voice fidelity**  
 Preserving someone's meaning, perspective, characteristic relationships, and ways of explaining while helping with expression. It does not imply inventing their beliefs or simulating their identity.
+
+**Wayfinding**  
+Orienting oneself within an environment and finding a path through it. In Koe, this can be physical, digital, social, or conceptual: knowing where one is, what is available, and how to continue.
