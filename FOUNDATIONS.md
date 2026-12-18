@@ -161,6 +161,8 @@ Human behavior is influenced by tools, incentives, interfaces, stress, history, 
 
 Inspecting these conditions before assigning blame does not erase responsibility. It produces a more accurate account of mechanism, responsibility, and possible intervention. Responsibility for an action and responsibility for the conditions that shaped it may belong to different people at the same time. Recognizing one does not settle the other.
 
+Responsibility can be transferred without the access, knowledge, authority, or capacity needed to exercise it. Instructions that presume familiarity with another practice can shift its learning burden onto people whose existing responsibilities leave little capacity to acquire that understanding. Align responsibility with the conditions for learning and action, including ways to inspect the experience being supported. Keep paths to expertise and feedback open among the people who build, use, and support a system so their different perspectives can inform one another.
+
 ## Interpretive Commitments
 
 These observations lead to Koe's characteristic stance.
