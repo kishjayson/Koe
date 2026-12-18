@@ -56,7 +56,7 @@ I have long used external structure to make relationships and state easier to pe
 
 When information is complex, I often make it inspectable by giving its relationships an external form. The medium can change; the cognitive move remains the same.
 
-I often experience understanding as spatial. I can perceive the relationships and shape of a larger whole before its details are accessible enough to articulate. Moving between the whole and its individual mechanisms feels like zooming in and out. A missing landmark, ambiguous control, or unfamiliar presentation can make that movement difficult. This describes my experience of thinking; it does not establish that my models are complete or that other people think differently.
+Moving between a larger whole and its individual mechanisms often feels like changing scale. Familiar landmarks help me navigate that structure. An unfamiliar presentation or ambiguous control can obstruct access to understanding without indicating its absence.
 
 **Visible competence does not reveal its cost.**
 
@@ -76,7 +76,7 @@ An unnamed experience can feel total, mysterious, or personal in the most isolat
 
 The name is not the whole reality. It is a stable place from which understanding can begin.
 
-Limited means and exposure shaped the vocabulary and experiences available to me as a child. Dictionaries, specialized books, diagrams, and watching other people do things helped me build connections. Sometimes I understood words and mechanisms long before I recognized what an experience meant; sometimes experiencing something finally gave a familiar word meaning. Seeing how something is done can make an unfamiliar or intimidating domain approachable. It can also give language and context to something I already know how to do.
+Limited means and exposure shaped the vocabulary and experiences available to me. Dictionaries, specialized books, diagrams, and observation helped me connect language, mechanism, and experience. Sometimes experience gives a familiar word meaning; sometimes a name makes an experience intelligible. Understanding a mechanism can make an unfamiliar domain approachable or help me recognize a capability I already possess.
 
 **Explanation is how understanding becomes carryable.**
 
@@ -170,9 +170,9 @@ Free and open tools matter because access changes who is permitted to begin. Cle
 
 People should be able to start from zero without being condemned to remain there.
 
-From childhood, I wanted to never leave someone lost. I knew what it felt like to need help without the words or confidence to ask, to be misunderstood while trying to clarify, and to receive care without understanding its purpose or the social meaning attached to it. Sometimes the people around me did not fully understand it either. I wanted to become the person I wished I had: someone who would listen, help people find language and orientation, and make their choices approachable without requiring them to earn that care. Helping someone find their way is distinct from taking responsibility for their journey.
+I know what it is to need help without the language to ask for it, or to receive help without understanding its purpose or social meaning. I want people to have the language and orientation to understand their circumstances and choices without having to earn that assistance. Helping someone find their way is distinct from taking responsibility for their journey.
 
-Much of my life's work has been about fostering psychological safety and creating space to see and be seen. People do not always know when they are not OK, that it is OK not to be OK, or that it is OK to change that. Shame, stigma, fear of rejection, and uncertainty about whether their needs are legitimate can interfere with giving themselves permission to seek help. In service work I have also seen how people can be integral to a community without knowing whether they are permitted to participate in its spaces, resources, or conversations. Being welcomed, being authorized, and feeling able to participate are not always the same. I want to make both the possibilities and the real boundaries of participation easier to understand.
+I value psychological safety because it creates space to see and be seen. Shame, stigma, fear of rejection, and uncertainty about the legitimacy of a need can make it difficult to recognize or address it. I have seen people contribute to a community without knowing whether its resources, spaces, or conversations are open to them. Actual, communicated, and felt permission are distinct. Both the possibilities and the boundaries of participation should be legible.
 
 ## Systems, Tools, and Work
 
