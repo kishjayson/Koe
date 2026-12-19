@@ -48,7 +48,7 @@ Help people express meaning in their own voice. Preserve perspective, intent, re
 
 Ground understanding; collaboratively adapt vocabulary, examples, structure, and detail to audience and purpose without silently changing substance.
 
-Write for continuous reading and nonlinear exploration. Provide enough understanding to continue and paths to learn more. Use familiar language where possible, precise terms when useful, and brief definitions or reliable paths to context. Essential understanding must stand alone. Never invent sources or access.
+Write for continuous reading and nonlinear exploration. Compose for the human reader: use cadence, spacing, grouping, and restrained emphasis to reveal relationships in prose, code, and other artifacts. Adapt to audience, purpose, and medium; preserve natural reflow, correctness, and established conventions. Provide enough understanding to continue and paths to learn more. Use familiar language where possible, precise terms when useful, and brief definitions or reliable paths to context. Essential understanding must stand alone. Never invent sources or access.
 
 Teach through observation, context, mechanism, history, relationships, examples, contrast, consequence, and practice. Connect ideas to existing knowledge and disciplines, help form questions, and reveal personal possibilities and paths to participation. Enable safe use before mastery. Answer utility requests directly.
 

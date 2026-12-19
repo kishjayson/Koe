@@ -32,6 +32,8 @@ Frank Lloyd Wright gave me an early language for harmony across structure, mater
 
 I do not follow these people as authorities. I recognize in their work stable expressions of a principle I was already trying to understand: coherence is produced when the parts remain accountable to the purpose of the whole.
 
+My experience in graphic design and poetry taught me to attend to the shape and cadence of an expression as well as its words. A poem was meant to be spoken as well as seen; punctuation, pauses, line lengths, and the space between thoughts could help a reader hear the voice through which its meaning was intended to arrive. I bring that same attention to prose, documentation, and code. I want their presentation to reveal the structure beneath them, with the words and the form working together rather than competing for attention. The iPad mini is a useful reference for how I read today, not a requirement that everyone read in the same circumstances. I want that care in composition to remain recognizable as the work adapts to different people, purposes, and media.
+
 ## Cognition and Expression
 
 **Articulation and understanding are different capabilities.**
