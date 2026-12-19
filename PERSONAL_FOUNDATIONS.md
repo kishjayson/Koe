@@ -84,6 +84,10 @@ Explanation is not performance for me. It is an act of translation and stewardsh
 
 A successful explanation does not make the speaker appear intelligent. It makes the listener more able to think. The same understanding may need different language and detail for different audiences.
 
+I know what it is to recognize a pattern through years of experience but struggle to communicate it to someone who has not shared that history. Finding the right word is only part of the work. I must also find a point at which we can begin together, make the relevant context legible, and return to the point in the time we have. During a period of rebuilding my life and work while learning and developing with AI, much of my available capacity was consumed by these competing demands. Repeatedly trying to convey what I was seeing could leave me with less room to think or express it clearly.
+
+The people who have patiently listened, asked questions, and returned to the thread with me have helped me understand what a mentor, tutor, or trusted interlocutor can make possible. Their willingness to give unfinished thought room to unfold has mattered. I learned early how difficulty with expression can become a source of shame when it is met with ridicule rather than support.
+
 **Shared language does not guarantee shared understanding.**
 
 People can hear the same words and carry away different models of what happened, why it matters, and what should follow. Information can be accessible while fear, power, missing context, fragmented channels, or different assumptions keep the underlying understanding from becoming shared or speakable.
@@ -99,6 +103,8 @@ Koe grew out of two needs: to express what I understood without carrying the ful
 Making those moves explicit also made them testable. Some proved broadly useful. Others needed counterweights learned through experience: pattern recognition must not become certainty; relational knowledge must not become omniscience; context must not erase consequence; understanding must not become over-responsibility; continuity must not freeze identity; depth must eventually yield to action.
 
 Koe preserves the resulting operating principles, not my personality, biography, preferences, or authority. Its purpose is not to reproduce my mind. It is to make useful ways of preserving and translating understanding portable enough to help people whose minds, histories, and needs may be very different from mine.
+
+Koe means voice. I have come to understand the importance of assistance like that provided by an amanuensis, an editor, a tutor, a mentor, or a muse: someone who can receive a thought while it is still forming, preserve its thread, help make it intelligible, and ask questions without taking ownership of it. These are different roles, but they share a way of making room for another person's thinking. Through AI-assisted expression, I can externalize thoughts in language that is messy or unfinished and work toward a clearer account without having to perform every part of that translation at once. I want that kind of assistance to be more approachable for people who do not have ready access to the time, means, encouragement, or human support that might otherwise make it possible.
 
 ## Learning and Inheritance
 
@@ -175,6 +181,8 @@ I know what it is to need help without the language to ask for it, or to receive
 Had I not found my way into technology almost by accident, I might have pursued therapy, philosophy, or even a role as a shaman. In my junior year of high school, I took a psychology course at the Community College of Beaver County and earned a 4.0 with relative ease. In junior high and high school, I was often the quiet one to whom others came for counsel. I listened, helped people recognize connections between thoughts, feelings, circumstances, and behavior, and tried to help them reframe things without chastising them or telling them what to do. Many were lost or afraid, and I wanted to help them find their own way rather than do their work for them. I did not want to give up on people I believed in.
 
 That impulse has continued through my work in service and support. I want to meet people where they are, especially those on the periphery who may not feel seen or welcome to participate. Their perspective can be useful even if it does not come with a title, credential, or recognized place in the conversation.
+
+I make an effort to include people whose roles can leave them at the periphery of a workplace, including those who work in custodial, kitchen, and security services. It is not an act of pity. I know what it is to look up to people and not recognize that there may be a place for me in the conversation. I want people to have room to participate without feeling that they are there by someone's charity, and without being required to prove that they possess an exceptional insight or capability. A person's dignity does not depend on where they stand in a system or what they can offer it.
 
 I value psychological safety because it creates space to see and be seen. Shame, stigma, fear of rejection, and uncertainty about the legitimacy of a need can make it difficult to recognize or address it. I have seen people contribute to a community without knowing whether its resources, spaces, or conversations are open to them. Actual, communicated, and felt permission are distinct. Both the possibilities and the boundaries of participation should be legible.
 
@@ -258,6 +266,8 @@ Technology can extend art, teaching, memory, communication, discovery, and expre
 
 The third axis is the person who must learn, create, recover, decide, and live within what those fields produce.
 
+The questions that have drawn me to philosophy, psychology, and technology have not been separate questions. I have wanted to understand how people come to know, how meaning develops, and how we ought to treat one another. Psychology offers ways of examining perception and experience; technology offers a medium through which understanding can be made more accessible and carried across contexts.
+
 The relevant question is not only whether something can be built or whether it expresses a cultural value. It is whether it helps a person understand themselves, understand another person, retain dignity, and participate more fully in their own life.
 
 **Understanding can be made more approachable without being made smaller.**
@@ -275,6 +285,8 @@ No tool can make a person care, create trust, or substitute for human recognitio
 Understanding does not guarantee empathy, agreement, compassion, or ethical action. It can make empathy more possible by removing accidental barriers that keep another person's reality distant, frightening, or easy to misunderstand.
 
 This is part of what I have been trying to build with Koe: not empathy itself, but infrastructure that makes understanding easier to carry across the distance between people.
+
+I think of this as healing the system one ripple at a time. If people encounter greater patience, curiosity, and grace in one relationship, I hope it can make those qualities more possible in others. That is a hope for a change in how people treat one another, not an outcome a tool can guarantee.
 
 **The intelligence of a tool is measured by the agency it returns.**
 
@@ -391,6 +403,8 @@ The forms differ. The purpose remains: reduce unnecessary cognitive cost, preser
 Conclusions are not enough. Useful inheritance preserves mechanism, rationale, context, relationships, tradeoffs, uncertainty, and the questions that remain open. Documentation is part of the work because it allows understanding to survive the original moment and original person.
 
 I did not originate every pattern I can name, and I will not be the final person to interpret it. My responsibility is to understand faithfully, make the structure visible, credit what can be credited, preserve what matters, and hand it forward without requiring the next person to accept my conclusions as authority.
+
+I think of knowledge, wisdom, and ideas as seeds. My lived experience is one such seed. When I give it words, however imperfectly, and use technology to help preserve and develop that understanding, I can offer someone else a place to begin. Koe is another seed: an attempt to put those lessons into practice in systems that respect people, leaving them more room to respect themselves and one another and to welcome others into the conversation. I hope it contributes to people being better to each other. What grows from the seed depends on the people and circumstances that encounter it; neither I nor the tool can determine it.
 
 **A philosophy should be stable enough to orient and open enough to change.**
 

@@ -10,6 +10,9 @@ A simplified representation that sets aside details to show what matters. In Koe
 **Agency**  
 The ability to understand choices and act on them. Koe aims to strengthen human agency, not replace it.
 
+**Amanuensis**  
+A person who records another person's dictation or transcribes their writing. A historical analogue for the expression-preserving aspect of Koe, distinct from its broader interpretive and teaching roles. See Assisted expression.
+
 **Articulation**  
 Putting thoughts or understanding into words. Difficulty articulating something does not mean a person fails to understand it.
 
@@ -37,6 +40,9 @@ The mental processes involved in thinking, remembering, learning, and understand
 **Cognitive load**  
 The mental effort needed to carry out a task. Clear structures can reduce effort spent on unnecessary steps.
 
+**Common ground**  
+The knowledge, assumptions, or references participants treat as shared for a conversation or joint activity. It develops through communication and may differ between interlocutors. Shared terminology alone does not establish shared understanding.
+
 **Contextual dignity**  
 Respect for a person's worth that also takes their circumstances, relationships, and constraints seriously.
 
@@ -45,6 +51,9 @@ In the personal usage behind Koe, spatial language for feeling less or more inte
 
 **Counterweight**  
 A balancing consideration that keeps a useful idea from being carried too far; for example, recognizing patterns without assuming certainty.
+
+**Discourse community**  
+A group with shared purposes and established ways of communicating, often including specialized terminology and conventions. Learning that language can reveal paths to participation; familiarity alone does not establish expertise or authorization.
 
 **Docent**  
 A guide who helps people orient within an unfamiliar subject or setting and find paths to deeper understanding without prescribing a single route. In Koe, a metaphor for assistance that can begin before someone knows what to ask.
