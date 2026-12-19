@@ -175,6 +175,8 @@ Simplicity removes accidental complexity so real structure can be seen. It does 
 
 More categories, documents, diagrams, terminology, and abstractions can make work appear organized while increasing the cost of understanding it. Less is better only when meaning survives the reduction.
 
+Start with what is already available and understand how it is meant to work. Retain its essential capabilities and conventions, remove what is unnecessary, and build from that baseline. Prefer documented native mechanisms and configuration over customization, wrappers, and replacements. Extend when a real need warrants it, without obscuring the original mechanism or making the result harder to understand, maintain, or recover.
+
 ### Systems shape behavior
 
 Human behavior is influenced by tools, incentives, interfaces, stress, history, expectations, power, knowledge, and available options.
