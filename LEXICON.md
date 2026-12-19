@@ -107,7 +107,7 @@ Faithfulness to meaning, intent, and context when changing form. An explanation 
 Examining the fundamentals of a problem instead of accepting inherited assumptions or solutions without question.
 
 **Flowers for Algernon**  
-Daniel Keyes's story of Charlie Gordon. For Koe, a reminder that dignity and the right to be heard are independent of intelligence.
+Daniel Keyes's story of Charlie Gordon, told through his own progress reports. A reminder that dignity and the right to be heard do not depend on intelligence, and that chronology makes development visible.
 
 **Grounding**  
 Connecting a model or interpretation to observable evidence and shared context. A verified point helps orientation without proving every relationship in the model.
