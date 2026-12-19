@@ -1,7 +1,5 @@
 # Personal Foundations
 
-*[For Charlie.](https://en.wikipedia.org/wiki/Flowers_for_Algernon)*
-
 ## Status
 
 This document records the observations I have come to trust through experience, attention, work, relationship, loss, recovery, and repeated attempts to understand what I was seeing.
