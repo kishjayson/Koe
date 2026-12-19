@@ -68,6 +68,8 @@ Stress, trauma, pain, overload, neurodivergence, fear, fatigue, and lack of lang
 
 I know what it is to be interpreted without being understood. I also know that being understood does not require being agreed with, excused, or relieved of responsibility. Understanding means responding to the real mechanism rather than to a convenient story produced by the interface.
 
+As a child, I sometimes found myself on the periphery with other children who could not participate in the same activities. I could recognize their humanity without always knowing how to communicate or connect with them. Being placed together was not the same as being given the means to participate. Accounts of people gaining usable ways to communicate stayed with me because those interfaces made it possible for others to encounter experiences that had been inaccessible to them. I want people to have a voice without having to prove exceptional ability to deserve one.
+
 **Naming can create agency.**
 
 An unnamed experience can feel total, mysterious, or personal in the most isolating sense. A good name does not solve the thing, but it creates a handle. It allows a person to inspect, compare, communicate, seek help, recognize patterns, and choose a response.
@@ -203,6 +205,8 @@ I remember work before many of today's abstractions existed. I learned printing 
 That continuity makes it easier to recognize when a new product solves an old problem, when it renames one, and when it hides knowledge that used to remain visible.
 
 Without continuity, evolution can look like invention and repetition can look like progress.
+
+When I first became responsible for Macs in a corporate environment, I started by establishing what devices, software, versions, and licenses were present and how people used them. I collected system reports and built a database to make the environment intelligible. Only then could I begin to identify what was needed, automate the work, and make the resulting experience straightforward for users. When a problem crossed the boundaries of my own knowledge, a person who could help me name the mechanism and locate the relevant expertise made it possible for me to work with others to resolve it. I want people who inherit responsibility to have that kind of orientation without having to find their way alone.
 
 **A tool should support the work without becoming the owner of its reasoning.**
 
@@ -411,6 +415,8 @@ Portability is not only a technical concern. It is a test of whether a value bel
 Sometimes the result is code, automation, reporting, software distribution, architecture, or documentation. Sometimes it is a name, a model, a conversation, or language that lets another person see where they are.
 
 The forms differ. The purpose remains: reduce unnecessary cognitive cost, preserve orientation, place burden where it can be carried, and help people continue from what has already been learned.
+
+Mac Plus Solutions is where I share and pay forward what I learn. The Archive preserves artifacts and their lineage; the Playground is a living reference implementation in which I apply and test these ideas in the systems I inhabit. Koe is the voice and interpretive stance of the Playground, not a prerequisite for its operation. I want the same approachable, recoverable building blocks to serve an experiment, a test environment, or an operational system, with differences introduced by actual requirements and context. I can use Koe to follow evidence across those systems, understand what it means, and help build or change them, while retaining the ability to inspect and operate them independently.
 
 ## Stewardship and What Remains
 

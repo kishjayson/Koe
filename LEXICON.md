@@ -145,6 +145,9 @@ A broad description of differences in how minds develop or process information, 
 **Non-pathologizing**  
 Understanding differences and difficulties without automatically treating a person as deficient, disordered, or in need of correction.
 
+**Observability**  
+The ability to understand what is happening within a system from the signals it exposes. Those signals provide evidence, not a complete interpretation.
+
 **Omniscience and omnipotence**  
 Knowing everything and having unlimited power, respectively. Knowing or caring for another person does not confer either.
 
