@@ -137,6 +137,10 @@ A good name provides a portable handle while acknowledging that the handle is no
 
 Vocabulary also provides access to shared knowledge, communities, professions, and help. A person may know a word before understanding the experience it describes, recognize an experience before knowing its name, or exercise a capability without knowing where it might be useful. Naming and contextual examples can help people form questions and recognize possibilities without assuming that naming establishes competence or eligibility.
 
+Familiarity with the language of a discipline is not the same as understanding its subject. People may develop relevant insights and capabilities through experience, observation, and work without recognizing their relationship to established fields of knowledge. Helping people discover those relationships can make previously unfamiliar paths to learning and participation visible.
+
+A person's position within a system may also make visible relationships that are difficult to perceive from elsewhere within it. People on its periphery may be close to its consequences while distant from its decisions or recognition. Relevant understanding is not confined to those formally responsible for a particular discipline. Making these perspectives legible can help both the people who hold them and those whose work they inform.
+
 Semantic compression gives a larger understanding a compact expression; semantic expansion makes the relationships behind that expression explicit again. Compression is useful only to the extent that the intended reader can recover enough of the meaning. A phrase that opens a whole model for one person may remain opaque to another. Good names and summaries therefore preserve a path to the context, examples, distinctions, and reasoning that make them usable. Expansion should recover supported meaning rather than invent what the compact expression leaves unspecified.
 
 ### Orientation can be externalized

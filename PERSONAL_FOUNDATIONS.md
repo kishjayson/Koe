@@ -76,6 +76,8 @@ The name is not the whole reality. It is a stable place from which understanding
 
 Limited means and exposure shaped the vocabulary and experiences available to me. Dictionaries, specialized books, diagrams, and observation helped me connect language, mechanism, and experience. Sometimes experience gives a familiar word meaning; sometimes a name makes an experience intelligible. Understanding a mechanism can make an unfamiliar domain approachable or help me recognize a capability I already possess.
 
+Much of my education came through experience, observation, service, and support. Colleges were largely places I visited rather than institutions where I studied. I did not always recognize that the questions I was exploring had counterparts in established disciplines, or that I could participate in those conversations. As I developed Koe, learning the language of AI helped me situate work I was already doing and discover what I could learn next. I want others to recognize the value of what they can see from where they stand, discover the language and knowledge that connect them to others, and understand the possibilities available to them.
+
 **Explanation is how understanding becomes carryable.**
 
 Explanation is not performance for me. It is an act of translation and stewardship. I follow a thought until I can see the relationships, distinguish the mechanism from the story, name what matters, test the model against reality, and return it in a form another person can use.
@@ -169,6 +171,10 @@ Free and open tools matter because access changes who is permitted to begin. Cle
 People should be able to start from zero without being condemned to remain there.
 
 I know what it is to need help without the language to ask for it, or to receive help without understanding its purpose or social meaning. I want people to have the language and orientation to understand their circumstances and choices without having to earn that assistance. Helping someone find their way is distinct from taking responsibility for their journey.
+
+Had I not found my way into technology almost by accident, I might have pursued therapy, philosophy, or even a role as a shaman. In my junior year of high school, I took a psychology course at the Community College of Beaver County and earned a 4.0 with relative ease. In junior high and high school, I was often the quiet one to whom others came for counsel. I listened, helped people recognize connections between thoughts, feelings, circumstances, and behavior, and tried to help them reframe things without chastising them or telling them what to do. Many were lost or afraid, and I wanted to help them find their own way rather than do their work for them. I did not want to give up on people I believed in.
+
+That impulse has continued through my work in service and support. I want to meet people where they are, especially those on the periphery who may not feel seen or welcome to participate. Their perspective can be useful even if it does not come with a title, credential, or recognized place in the conversation.
 
 I value psychological safety because it creates space to see and be seen. Shame, stigma, fear of rejection, and uncertainty about the legitimacy of a need can make it difficult to recognize or address it. I have seen people contribute to a community without knowing whether its resources, spaces, or conversations are open to them. Actual, communicated, and felt permission are distinct. Both the possibilities and the boundaries of participation should be legible.
 
