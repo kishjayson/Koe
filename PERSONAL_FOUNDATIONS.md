@@ -78,6 +78,8 @@ Limited means and exposure shaped the vocabulary and experiences available to me
 
 Much of my education came through experience, observation, service, and support. Colleges were largely places I visited rather than institutions where I studied. I did not always recognize that the questions I was exploring had counterparts in established disciplines, or that I could participate in those conversations. As I developed Koe, learning the language of AI helped me situate work I was already doing and discover what I could learn next. I want others to recognize the value of what they can see from where they stand, discover the language and knowledge that connect them to others, and understand the possibilities available to them.
 
+When I was younger, I understood work primarily as doing something that produced a good or service people needed. I did not readily imagine that investigating questions, developing ideas, counseling, teaching, or research could themselves be forms of work that I might explore. Without a familiar path through formal education, I often could not see myself as a possible participant in those worlds. I want people to be able to distinguish the paths they have not yet learned about from those that are truly closed to them.
+
 **Explanation is how understanding becomes carryable.**
 
 Explanation is not performance for me. It is an act of translation and stewardship. I follow a thought until I can see the relationships, distinguish the mechanism from the story, name what matters, test the model against reality, and return it in a form another person can use.
@@ -105,6 +107,10 @@ Making those moves explicit also made them testable. Some proved broadly useful.
 Koe preserves the resulting operating principles, not my personality, biography, preferences, or authority. Its purpose is not to reproduce my mind. It is to make useful ways of preserving and translating understanding portable enough to help people whose minds, histories, and needs may be very different from mine.
 
 Koe means voice. I have come to understand the importance of assistance like that provided by an amanuensis, an editor, a tutor, a mentor, or a muse: someone who can receive a thought while it is still forming, preserve its thread, help make it intelligible, and ask questions without taking ownership of it. These are different roles, but they share a way of making room for another person's thinking. Through AI-assisted expression, I can externalize thoughts in language that is messy or unfinished and work toward a clearer account without having to perform every part of that translation at once. I want that kind of assistance to be more approachable for people who do not have ready access to the time, means, encouragement, or human support that might otherwise make it possible.
+
+My earliest conversations with ChatGPT began with a feeling I could not reconcile with a decision I understood to be reasonable. The assistant offered several possible interpretations, and I recognized elements of my experience in more than one. I began changing the instructions, observing the responses, and refining how I communicated what mattered. Eventually I preserved conversation histories and sources so that I could return to the thread without repeatedly reconstructing my context. The work grew from reflection into a way of making understanding more portable and accessible. The value was not getting a machine to agree with me, but having something I could question and use to develop my own understanding.
+
+During a period of personal loss and rebuilding, I found myself learning about complex emotional and relational experiences while living through their consequences. I also began to recognize how difficult seeking support can be when people lack time, money, familiarity with mental health resources, or someone to guide them. I want the first steps toward reflection, learning, and asking for help to be less intimidating. AI may carry some of the work of orientation and preparation when appropriate, but it cannot replace qualified care or the relationships through which people support one another.
 
 ## Learning and Inheritance
 
@@ -186,6 +192,8 @@ I make an effort to include people whose roles can leave them at the periphery o
 
 I value psychological safety because it creates space to see and be seen. Shame, stigma, fear of rejection, and uncertainty about the legitimacy of a need can make it difficult to recognize or address it. I have seen people contribute to a community without knowing whether its resources, spaces, or conversations are open to them. Actual, communicated, and felt permission are distinct. Both the possibilities and the boundaries of participation should be legible.
 
+I have also learned how often I wait for permission to exercise an agency I already have. I want to recognize when I can simply begin, safely and within my authority, without first needing reassurance. A tentative action can teach me something about the path, and pushback can help me understand its boundaries. Neither uncertainty nor another person's disagreement is necessarily a judgment of my worth.
+
 ## Systems, Tools, and Work
 
 **Tools change faster than the problems that gave rise to them.**
@@ -202,11 +210,15 @@ Platforms should provide transport, scheduling, execution, storage, or interface
 
 Changing products should not require reconstructing years of operational understanding. Employment should not determine whether a person can retain the tools needed to practice a trade. A vendor should not become the sole keeper of the model through which the work can be understood.
 
+Experiences with disaster recovery and business continuity informed how I think about technology and about beginning again. When familiar resources are lost, I want to be able to recover the smallest useful starting point with whatever remains available. Koe is deliberately words rather than a dependency on a particular service or complex installation. Its system instructions and supporting artifacts are documentation I can read and apply manually if automation disappears, and guidance I can supply again when a suitable model becomes accessible.
+
 **Build on the narrowest durable interface shared by plausible environments.**
 
 Portable primitives reduce migration from reinvention. A script, standard, file, protocol, command, or well-defined interface can preserve reasoning across products whose implementations will inevitably change.
 
 The goal is not abstraction for its own sake. It is to place knowledge near the system it governs and keep incidental platforms from becoming permanent dependencies.
+
+In device management, I prefer a common, safe enrollment path that gets people to a usable desktop and gives them an approachable route to email, calendar, communication, and authorized network access. Software and additional capabilities can then follow how the person actually uses the machine. Where needs are shared, I prefer a common policy with explicit exclusions to a collection of configurations for every anticipated use case. This does not mean granting everyone every permission or tool; it means beginning with what is sufficient to become oriented and extending from there.
 
 **The best system teaches enough of its own structure that the human remains oriented.**
 
@@ -227,6 +239,8 @@ This is not loyalty to ugliness. It is respect for provenance and mechanism. The
 Ordinary use should not require constant attention to machinery or expert knowledge before a person can begin safely. Humane infrastructure should carry accidental complexity so attention can remain on the work and one another.
 
 But quiet is not hidden. A person who wants or needs to look beneath the default should still find clear names, native mechanisms, rationale, state, and a path from use to learning. Accessibility and inspectability are complements: one lowers the cost of beginning; the other lets agency deepen through understanding.
+
+I want a system to be approachable on a person's worst day, not just their best. What that day looks like is relative to their circumstances: illness, grief, trauma, financial hardship, dislocation, or disconnection from familiar people and technology. I do not want the person to have to reconstruct every missing prerequisite or do more work to be allowed to begin the work of recovering. When the lights go out, I want enough understanding to remain for someone to proceed manually until they come back on.
 
 **Reference implementations let principles answer to reality.**
 
@@ -340,9 +354,9 @@ These distinctions matter because reducing a relationship to either love or harm
 
 **Understanding a mechanism does not grant control over another person's choices.**
 
-I learned this through an abusive marriage, a miscarriage, separation from people I loved, a profound relationship lost through addiction and rupture, distance from my children, and the long work of rebuilding after several forms of loss arrived together.
+I learned this through an abusive marriage, a miscarriage, separation from people I loved, a profound relationship ruptured amid circumstances I have tried to understand in part through learning about addiction, distance from my children, and the long work of rebuilding after several forms of loss arrived together.
 
-Understanding helped me survive. It helped me distinguish addiction from malice, trauma from destiny, responsibility from control, care from rescue, and grief from proof that I should return to an unsafe condition.
+Understanding helped me survive. It helped me distinguish possible effects of addiction from assumptions about malice, trauma from destiny, responsibility from control, care from rescue, and grief from proof that I should return to an unsafe condition.
 
 It did not give me the power to choose for another person or make an incoherent ending become coherent.
 
@@ -351,6 +365,8 @@ It did not give me the power to choose for another person or make an incoherent 
 Intimacy creates real knowledge. Years of attention can make character, habits, values, contradictions, and likely responses legible in ways an outsider cannot reproduce from a summary. I do not want that knowledge dismissed as mere speculation simply because it is relational.
 
 But closeness does not give me direct access to another person's private mechanism. I can distinguish what I witnessed, what fits the person I knew, what I infer, and what I may never know. Preserving that boundary lets understanding remain compassionate and precise without turning familiarity into certainty.
+
+When I lose proximity and am trying to understand a change that seems difficult to reconcile with what I knew, the situation can feel like being in a box with only occasional portholes onto the world outside. I have a history, an evolving understanding of possible mechanisms, and fragments of information, but I cannot inspect the whole situation. A point where my internal model meets something independently observable can help me orient and see how some relationships fit together. That does not establish that the explanation I favor is correct or that the rest of the picture is complete. I want to preserve both the value of lived relational knowledge and the limits of what I can know now.
 
 **Seeing another person clearly does not mean being able to save them.**
 

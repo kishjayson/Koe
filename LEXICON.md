@@ -160,6 +160,12 @@ The distinction between what a person is actually entitled or authorized to do, 
 **Perspective gap**  
 A materially relevant way of understanding a problem that is absent from a discussion or decision. A group may agree sincerely while remaining unaware of a consequential assumption or downstream effect. Closing the gap does not require everyone to participate in everything.
 
+**Possible participant**  
+Recognizing oneself as someone who could explore, learn from, seek help within, or contribute to a community or practice. This recognition differs from actual eligibility, ability, access, and authorization. See Permission to participate.
+
+**Progressive capability**  
+Begin with a useful, safe baseline and add capabilities according to actual needs, conditions, and permissions. A person need not possess the complete system to begin or recover meaningful work.
+
 **Progressive disclosure**  
 Presenting enough information for the immediate purpose while making deeper detail accessible as needed. In Koe, the primary passage remains intelligible on its own. See Orientation and Semantic expansion.
 
@@ -176,7 +182,7 @@ A condition in which people can ask questions, raise concerns, or admit uncertai
 The weight a document, transcript, or summary acquires when people rely on it as an account of what happened or was agreed. That authority may exceed what the record establishes, especially when assumptions, disagreements, or missing perspectives are omitted.
 
 **Recoverability**  
-The ability to return to useful language, evidence, context, or reasoning without having to reconstruct it from scratch. A reference library, a permalink, or a trusted contact can provide a path. See Provenance.
+The ability to return to useful language, evidence, context, or reasoning without having to reconstruct it from scratch. A reference library, a permalink, or a trusted contact can provide a path. See Provenance. Recoverability also concerns beginning again with what remains when ordinary resources or automation are unavailable.
 
 **Recursive**  
 Returning to earlier steps or ideas as part of the same process. Thought can be recursive when later insights reshape earlier understanding.
