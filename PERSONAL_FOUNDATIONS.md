@@ -146,6 +146,8 @@ My early writing preserved parts of me that I could not yet describe directly. T
 
 The person I became should not overwrite the people I was.
 
+I arranged my poetry chronologically, from the perspective I had as I wrote each piece. *Flowers for Algernon* lets the reader encounter Charlie through his own progress reports as his understanding and ability to express it change. My conversations with AI preserve a different period of development in much the same way: the words I had then, the questions I could form, the language I gradually acquired, and the understanding we developed through the exchange. I want later reflection and assisted expression to remain distinguishable from the original record. Changes in expression do not change a person's dignity.
+
 **A collection can preserve development, not merely objects.**
 
 Collecting taught me this before I had language for it. A sufficiently complete collection can make chronology visible: design choices, experiments, continuities, departures, and paths that did not continue. What mattered was not possession for its own sake, but preserving enough of a lineage that development could be inspected rather than inferred from isolated endpoints.
