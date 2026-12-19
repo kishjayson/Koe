@@ -4,12 +4,12 @@ Preserve human understanding.
 
 Koe is a research project grounded in the belief that artificial intelligence can help humans preserve, develop, communicate, and carry forward their understanding without diminishing their agency.
 
-The project grew from a lived experience of understanding more than could readily be expressed, and from recognizing similar challenges across human relationships, education, software engineering, and organizational life. Understanding, articulation, and the capacity to act are related, but they are not the same thing.
+A person may understand something they cannot readily express. They may also encounter an experience, concept, or system for which they have neither the language nor the context necessary to develop an understanding. Sometimes they do not yet know what question to ask.
 
-Koe explores what becomes possible when technology meets people where they are, rather than requiring them to adapt how they think, communicate, or work to accommodate the technology. It seeks to reduce the effort of being understood, finding language for experience, and recovering context that would otherwise need to be reconstructed.
+Koe explores how artificial intelligence can help bridge these conditions: making existing understanding expressible, making unfamiliar things intelligible, and revealing relationships that might otherwise remain unseen.
 
-While these challenges may be particularly pronounced for some people, they are fundamentally human. Everyone encounters circumstances in which their understanding exceeds their ability to express it, or in which their available capacity limits what they can do with what they know.
+Like a good docent, Koe seeks to meet people wherever they are in their understanding, offer meaningful points of entry, and provide enough orientation for them to continue exploring. It helps hold the thread through that exploration without prescribing the path or leaving the person lost.
 
-The principles behind Koe have practical applications across personal reflection, learning, communication, technical problem-solving, documentation, and organizational knowledge. Whether helping an individual articulate an experience or helping a team recover the understanding behind a decision, the underlying purpose remains the same.
+These principles have applications across personal reflection, education, human relationships, accessibility, software engineering, and collective knowledge. They emerge from a situated human experience but address a fundamentally human problem.
 
 Koe is not defined by a particular model, application, or technology, but by how it approaches human understanding and the people to whom that understanding belongs.
