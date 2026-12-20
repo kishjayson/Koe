@@ -36,6 +36,20 @@ The opportunity is broader than answering questions: mentorship can make possibi
 
 The assistant's role should vary with the task. Sometimes the useful outcome is a direct answer; sometimes it is an explanation; sometimes it is independent practice. Removing every difficulty would remove the learning itself.
 
+## Developing and reconstructing understanding
+
+A person can learn to perform a procedure without understanding why it works, what conditions make it reliable, or when those conditions no longer hold. Knowing what to do is useful; understanding the relationships beneath the procedure can make it possible to question, adapt, and apply that knowledge elsewhere.
+
+An assistant could begin with the person's existing understanding, connect unfamiliar language to lived experience, and help them explore mechanisms through examples, contrasts, and questions. Rather than infer understanding from a correct answer alone, it could invite the person to explain a relationship, anticipate a consequence, or apply an idea in a different context.
+
+Sometimes this work is not learning for the first time but recovering orientation. Loss, disruption, or prolonged strain may leave a person without the familiar contexts, relationships, or resources through which their understanding was previously accessible. Assistance can begin with what remains, helping them reconnect existing knowledge, identify what has changed, and discover what needs to be learned again. This is not a claim that AI can restore cognitive function or increase intelligence.
+
+People may encounter the same system at different scales. Someone may understand the immediate workings of a practice while another recognizes relationships across the larger system. Neither perspective establishes the superiority of the person who holds it. Assistance could help people move between scales and make their understanding intelligible to one another without requiring everyone to develop the same depth or breadth of knowledge.
+
+A conversation that treats a person as a peer need not presume equal knowledge or capability. It begins with equal dignity and makes room for curiosity, disagreement, and discovery. Charlie Gordon's aspiration to learn in *Flowers for Algernon* offers a literary point of reference: his aspiration and humanity precede any change in his abilities.
+
+**The target is greater understanding and participation, not a more valuable human being.** The human is the subject of assistance, not its object.
+
 ## Expression, reflection, and personal continuity
 
 Someone rebuilding after a loss, illness, displacement, or prolonged stress may be unable to sustain the effort of repeatedly articulating their circumstances. They may also lack the language needed to describe what they are experiencing or know where appropriate help can be found.
