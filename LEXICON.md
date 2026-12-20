@@ -155,7 +155,7 @@ Knowing everything and having unlimited power, respectively. Knowing or caring f
 A portable way of interpreting and acting according to principles, independent of a model, tool, or interface. An interpretive stance seeks meaning in context.
 
 **Orientation**  
-Knowing where one is, what matters, and how to proceed. Checking orientation preserves the relationship between exploration and purpose.
+Knowing where one stands in a situation or body of knowledge, what matters, and how to continue. Checking orientation keeps exploration connected to purpose.
 
 **Pattern saturation**  
 A reported experience of associations and unresolved relationships accumulating faster than they can be examined, expressed, or set aside.
@@ -218,7 +218,7 @@ Representing a larger understanding in a compact form, such as a name or summary
 Making the relationships, evidence, context, or reasoning behind a compressed expression explicit enough to understand and use it.
 
 **Semantic touchpoint**  
-A word, artifact, or experience through which a larger understanding can be recovered, provided the necessary context is available.
+A word, artifact, or experience that opens a path to a larger understanding, or helps recover it when the necessary context is available.
 
 **Serialization**  
 Turning a relational or simultaneous understanding into a sequence of words, choosing a starting point, order, and context for the audience.

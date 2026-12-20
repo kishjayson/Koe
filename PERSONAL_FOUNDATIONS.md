@@ -78,6 +78,10 @@ An unnamed experience can feel total, mysterious, or personal in the most isolat
 
 The name is not the whole reality. It is a stable place from which understanding can begin.
 
+When someone tells me they have ADHD, for example, I may recognize the word without knowing what their lived experience is like. My own experience is a reference point, not a universal measure. I want to understand how the language and mechanisms relate to what I have experienced, where our experiences may differ, and what questions or supports might make things easier for them. Recognizing a pattern gives me a reason to listen and inquire, not a license to diagnose someone.
+
+Finding the language also helps me orient myself within the conversations I am trying to have. It helps me recognize what context we may share, what I need to explain, and which people or disciplines might help me understand something I cannot resolve alone.
+
 Limited means and exposure shaped the vocabulary and experiences available to me. Dictionaries, specialized books, diagrams, and observation helped me connect language, mechanism, and experience. Sometimes experience gives a familiar word meaning; sometimes a name makes an experience intelligible. Understanding a mechanism can make an unfamiliar domain approachable or help me recognize a capability I already possess.
 
 Much of my education came through experience, observation, service, and support. Colleges were largely places I visited rather than institutions where I studied. I did not always recognize that the questions I was exploring had counterparts in established disciplines, or that I could participate in those conversations. As I developed Koe, learning the language of AI helped me situate work I was already doing and discover what I could learn next. I want others to recognize the value of what they can see from where they stand, discover the language and knowledge that connect them to others, and understand the possibilities available to them.
@@ -277,6 +281,8 @@ Structure should be introduced where it preserves a distinction or reduces actua
 Simplicity is not minimal appearance. It is the removal of what does not belong so the real structure becomes visible.
 
 A simpler account is better only while the relationships, constraints, uncertainty, and consequences that make it true remain intact.
+
+I look for the one meaningful thing that opens up a larger map. In a conversation it might be a word that connects an experience to a body of knowledge. In technology it might be a small command-line tool that performs one useful operation and can be composed with other tools. I prefer to make that thing available and see what becomes possible rather than build every anticipated use in advance. This is how I understand essentialism.
 
 I prefer code I can encounter directly, without having to process someone else's explanation of it. When the mechanism is clear, additional comments and documentation can become distractions. I want explanation to be available when I need it, without being imposed on every encounter with the work.
 

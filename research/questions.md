@@ -26,7 +26,7 @@ Can an assistant help turn fragmented, nonlinear, emotional, dictated, or unfini
 
 The challenge is not simply generating fluent language. The assistant must preserve what the person meant, distinguish its own contribution, and make it possible to correct or reject an interpretation. The quality of expression does not independently establish the quality of understanding.
 
-Conversely, can the assistant help someone orient in a domain for which they lack vocabulary or context? What kinds of examples, questions, or paths to established knowledge let someone begin without requiring them to first know what to ask?
+Conversely, can the assistant help someone orient in a domain for which they lack vocabulary or context? What kinds of examples, questions, or paths to established knowledge let someone begin without requiring them to first know what to ask? Can a compact entry point help someone locate relevant expertise, establish common ground, and independently pursue a larger understanding?
 
 ## Continuity and knowledge
 
@@ -50,7 +50,7 @@ Design for difficult circumstances, not only the ideal user on an ideal day. The
 
 Can a person gain orientation in a difficult interaction without the assistant claiming knowledge of another person's intentions? Can it help prepare a question or locate appropriate human support without becoming the judge of the relationship?
 
-Respecting human dignity implies taking expression seriously even when it is difficult to understand. It also requires respecting the agency and privacy of people represented in a record. Assistance must not transform ambiguous signals into psychological profiles or substitute agreement for evidence.
+Respecting human dignity implies taking expression seriously even when it is difficult to understand. It also requires respecting the agency and privacy of people represented in a record. Assistance must not transform ambiguous signals into psychological profiles or substitute agreement for evidence. Can explanatory and diagnostic language make patterns and possible supports more intelligible without collapsing different lived experiences into a category or requiring a diagnosis before offering accessible assistance?
 
 ## Recovery and transfer
 

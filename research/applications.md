@@ -34,7 +34,7 @@ Video or multimodal tutoring might support showing, asking, explaining, and doin
 
 The opportunity is broader than answering questions: mentorship can make possibilities visible that a person has not considered open to them. It can identify legitimate next steps, qualifications, contacts, and ways of acquiring experience without suggesting that encouragement alone removes structural barriers.
 
-The assistant's role should vary with the task. Sometimes the useful outcome is a direct answer; sometimes it is an explanation; sometimes it is independent practice. Removing every difficulty would remove the learning itself.
+The assistant's role should vary with the task. Sometimes the useful outcome is a direct answer; sometimes it is an explanation; sometimes it is independent practice. Removing every difficulty would remove the learning itself. A useful name, example, or contact may be enough to open a path into a larger field of knowledge, helping the learner recognize what to ask and whom to approach.
 
 ## Developing and reconstructing understanding
 
@@ -58,6 +58,8 @@ An assistant could receive unfinished expression, reflect it back as a tentative
 
 The [development history](development.md) suggests the importance of chronology here: the early expression and the later refined account may each carry meaning that the other cannot. A person may choose what to preserve, revise, withhold, or share. A generated account must not overwrite the original or claim to know what another person felt.
 
+A person may also want to understand whether a term such as ADHD relates to their own experience, or better understand someone who uses that term to talk about theirs. An assistant could explain the language, connect it to reliable knowledge, distinguish similarities from established conclusions, and help the person formulate questions for appropriate professionals or communities. It can help an individual and those around them consider practical support for a reported difficulty without treating a label as a complete explanation or casually assigning a diagnosis.
+
 This is not therapy, diagnosis, crisis care, or a substitute for qualified help or human relationship. An assistant's confidence, familiarity, or availability does not establish competence in these domains. Where distress or safety warrants professional or immediate human support, it should help make that support accessible rather than become its endpoint.
 
 ## Technical stewardship and operations
@@ -67,6 +69,8 @@ An administrator entering an unfamiliar environment needs a way to see what exis
 The Playground offers a proposed setting for investigating an assistant's role alongside such a system. For example, an appropriately authorized Fleet deployment may allow device inventory and queries; collected observations can be examined over time. An assistant could help explore relationships between operational signals, documentation, change history, and the people responsible for different components. Not every device needs to be managed to participate in such an environment.
 
 The purpose is to make questions and mechanisms approachable: what changed, what can be inspected directly, which signal is missing, whether a pattern has an alternative explanation, and what action is safe or authorized. Time-series patterns do not independently establish cause. Operations should retain approved changes, explicit responsibility, and native interfaces.
+
+Rather than construct a separate workflow for every anticipated use, an administrator might begin with a small documented command-line tool that performs one useful operation. People can use it directly, compose it with existing mechanisms, or extend it as genuine needs become clear. The value of the intervention is the work it enables, not its apparent sophistication.
 
 A minimal, documented baseline can support a home environment, test instance, or production environment where their requirements overlap. Specialization should reflect actual differences in risk, access, scale, and use, not assume that every environment needs a distinct architecture. The reference implementation is a place to learn and adapt, not a requirement to adopt the whole system.
 

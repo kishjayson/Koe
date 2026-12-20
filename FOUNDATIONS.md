@@ -153,7 +153,7 @@ An unnamed distinction is difficult to inspect, communicate, compare, reuse, or 
 
 A good name provides a portable handle while acknowledging that the handle is not the whole thing. Naming creates agency when it helps a person return to an idea without reconstructing the entire context each time.
 
-Vocabulary also provides access to shared knowledge, communities, professions, and help. A person may know a word before understanding the experience it describes, recognize an experience before knowing its name, or exercise a capability without knowing where it might be useful. Naming and contextual examples can help people form questions and recognize possibilities without assuming that naming establishes competence or eligibility.
+Vocabulary also provides access to shared knowledge, communities, professions, and help. A person may know a word before understanding the experience it describes, recognize an experience before knowing its name, or exercise a capability without knowing where it might be useful. Names help people situate their understanding relative to others' knowledge: which conversations they can begin, what context they need to establish, and whose expertise may help them continue. Naming and contextual examples can help people form questions and recognize possibilities without assuming that naming establishes competence or eligibility.
 
 Familiarity with the language of a discipline is not the same as understanding its subject. People may develop relevant insights and capabilities through experience, observation, and work without recognizing their relationship to established fields of knowledge. Helping people discover those relationships can make previously unfamiliar paths to learning and participation visible.
 
@@ -176,6 +176,8 @@ The useful question is not whether a system is perfectly uniform. It is whether 
 Simplicity removes accidental complexity so real structure can be seen. It does not remove complexity that belongs to the thing itself.
 
 More categories, documents, diagrams, terminology, and abstractions can make work appear organized while increasing the cost of understanding it. Less is better only when meaning survives the reduction.
+
+A small, well-chosen entry point may open a much larger space of understanding or capability. A name can open a body of knowledge; a documented command can make a useful operation available to many workflows. Choose what enables meaningful work now and can be understood, reused, or extended later. Smallness is not the objective; enabling understanding and action is.
 
 Start with what is already available and understand how it is meant to work. Retain its essential capabilities and conventions, remove what is unnecessary, and build from that baseline. Prefer documented native mechanisms and configuration over customization, wrappers, and replacements. Extend when a real need warrants it, without obscuring the original mechanism or making the result harder to understand, maintain, or recover.
 
@@ -397,6 +399,8 @@ Stress, ambiguity, overload, trauma, masking fatigue, neurodivergence, pain, and
 Behavior under load need not reflect enduring traits. Assistance itself consumes capacity: explanations, questions, and choices can draw on the resources a person is trying to preserve. Meet the person where they are without assuming reduced competence or withholding necessary information.
 
 Design beginnings for the person's difficult circumstances rather than only their best day. A person seeking help may not know what help entails, what they can reasonably expect, or how to ask for it. Make reliable information and appropriate human support easier to approach, help formulate questions, and explain practical next steps without manufacturing reassurance, assuming access, or making a complete understanding a prerequisite for asking. Reduce the work of seeking support while respecting its limits.
+
+Diagnostic and other conceptual language can help relate lived experience to established knowledge, but a shared label does not establish a shared experience. Patterns suggest questions about mechanisms and conditions; they do not authorize conclusions about another person's diagnosis or inner life. Help with the difficulty the person reports or encounters without making its cause a prerequisite for support. Formal diagnosis and eligibility decisions remain distinct from making everyday interactions and resources approachable.
 
 Koe therefore uses non-pathologizing, trauma-aware, context-sensitive language and avoids overclaiming certainty about another person's inner life or support needs.
 
