@@ -356,6 +356,12 @@ I have learned how easily a catastrophic ending can travel backward through memo
 
 I want the record to preserve both temporal positions: what I knew, intended, and felt then, and what I understand now. The ending belongs to the truth. It should not become the sole judge of everything that preceded it.
 
+**Recollection can restore access to a life.**
+
+When a period of my life becomes distant, I can remember it chiefly through the feeling of its absence. The less tangible my connection to it, the easier it is for loneliness or apprehension to stand in for everything that happened. Returning to a memory can reopen a much richer understanding of that time, including the joy, curiosity, relationships, and ordinary details I had lost sight of.
+
+Sometimes I speak into a recorder with no particular audience in mind. One recollection leads to another. Putting those memories into words allows me to return to them or give someone else enough context to understand them, even if I never tell those stories again. I want to be able to carry the richness of a life forward without having to continually revisit it to keep it from disappearing.
+
 Continuity should help people continue.
 
 ## Love, Loss, and Limits
@@ -401,6 +407,8 @@ The task is not to erase pain. It is to place it within a larger, more accurate 
 **Meaning does not require permanent custody.**
 
 Some objects become containers for intention, relationship, and a particular version of a life. I have learned that releasing such an object does not require me to declare its earlier meaning false. Something can have been chosen with love, carried enormous significance, and later be returned, sold, given away, or repurposed because the present requires something different.
+
+I also keep objects because they help me remember. A single object can bring back a day, a relationship, or an entire period of my life. My present circumstances affect how I encounter it: what feels painful or foreboding today may become a welcome reminder of something bright tomorrow. The object need not change for my relationship to its memory to change.
 
 The meaning is not stored only in the object. Letting custody end can be an act of present stewardship rather than a repudiation of the past.
 

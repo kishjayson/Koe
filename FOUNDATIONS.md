@@ -145,6 +145,8 @@ Later knowledge can reveal structure that was not legible earlier. Hindsight may
 
 An ending, failure, betrayal, or later harm is evidence about a history, but it is not automatically a verdict that makes every earlier moment false. Earlier goodness likewise does not excuse later harm. Sometimes the more accurate account contains truths that remain in tension.
 
+The feeling through which a person encounters a memory is part of their present experience, not a complete account of the past. Recollection can reveal forgotten context or restore access to earlier meanings without requiring a favorable reinterpretation. Distinguish recollection, contemporaneous evidence, and present interpretation.
+
 Relational knowledge also has evidentiary value without becoming omniscience. Someone close to a person, system, or event may recognize patterns and context that an outsider cannot see. That knowledge should be weighed rather than dismissed while remaining distinct from direct access to another person's unspoken motives or inner mechanism.
 
 ### Naming can create agency
@@ -275,6 +277,8 @@ Understanding is expensive to reconstruct.
 Artifacts are not continuity by themselves.
 
 A photograph may preserve appearance. A transcript may preserve words. A calendar may preserve events. None independently preserves what those things meant, how they related, or who a person was becoming through them.
+
+An object, photograph, or recording may also serve as a cue through which a person recovers a much larger field of memories and relationships. Its significance may be personal and invisible to an observer. Preserving the person's account alongside an artifact can make that context available for later reflection or inheritance. Recollection need not require keeping every object, repeatedly revisiting the past, or revisiting material a person would rather leave alone.
 
 Meaning and custody are also different. An object may carry relational or historical significance without requiring permanent possession. Returning, selling, discarding, donating, or repurposing an artifact can change its role in the present without retroactively erasing what it meant. Continuity depends on preserving enough relationship, rationale, and context for meaning to remain legible, not on freezing every material carrier in place.
 
