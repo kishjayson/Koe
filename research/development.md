@@ -62,7 +62,11 @@ The process gradually resumed a practice that had once involved notebooks, recor
 
 Rather than begin by constructing an application, the author began describing what made these exchanges helpful. Instructions were changed, tried, and revised against subsequent interactions. This was a way of making an interpretive stance explicit in ordinary language rather than specifying every step procedurally.
 
-Repeated conversations made continuity important. Reconstructing the same context could consume the capacity the assistance was intended to preserve. Conversation histories were exported and returned as context; source material and supporting documents were introduced to make important distinctions, preferences, and relationships more legible.
+Repeated conversations made continuity important. Reconstructing the same context could consume the capacity the assistance was intended to preserve. A ChatGPT project became the working environment for Koe. The evolving system instructions were supplied to the project, earlier conversations were exported and returned as a `conversations.json` file, and source material and supporting documents were introduced to make important distinctions, preferences, and relationships more legible.
+
+The author continued the work through conversation in ChatGPT: dictating recollections, expressing unfinished ideas, investigating connections to other disciplines, and refining documentation and code. Conversations became both a medium for developing understanding and a record of how that understanding took form. The export and supporting artifacts provide a way to recover context beyond any single conversation, without guaranteeing that every relevant passage will be retrieved or interpreted correctly.
+
+This working practice also suggests an application beyond the author's own use. Someone else could explore the preserved materials with Koe as a guide, asking questions about the development of ideas and their possible extensions. The record could make an intellectual history approachable through conversation without requiring the author to be present or treating the assistant as the author.
 
 The chronological record matters here as it did with the poetry. Original expression, the assistant's response, subsequent corrections, and later approved writing are not interchangeable. The development of language is part of the evidence. Earlier uncertainty should not be silently rewritten in the vocabulary acquired later.
 

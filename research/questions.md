@@ -38,6 +38,8 @@ Can an assistant retrieve relevant context and reconstruct an account with clear
 
 Chronology is not sufficient by itself, but sometimes it is part of the evidence. In a poem, a sequence of versions, a technical decision, or a series of conversations, later interpretation must not overwrite the earlier record. An account of how an understanding developed is different from the polished understanding that eventually emerged.
 
+An intellectual archive raises a related question: can a reader recover the development and context of an author's understanding through conversation, rather than only locating the author's conclusions? Can the assistant connect materials across time, distinguish the author's words from the assistant's contributions, and expose competing interpretations? When asked about something the author never addressed, can it explore an application of documented principles without attributing a new belief to the author?
+
 ## Capacity, access, and participation
 
 How do fatigue, stress, disability, language, experience, resources, and social conditions affect participation? Which demands are necessary for the work itself and which arise from the way assistance or an institution is organized?

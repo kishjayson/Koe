@@ -86,6 +86,18 @@ This extends the idea of a docent: a guide who helps someone orient within a col
 
 When resources disappear, preserving enough of the understanding, material, and mechanisms to begin again is a core design constraint. Permissions, licensing, privacy, and provenance continue to matter.
 
+## Interactive intellectual archives
+
+An intellectual archive may contain a person's writing, correspondence, notes, recollections, conversations, code, and successive versions of their work. Together, these materials may preserve not only what the person concluded but how their understanding developed. An interpretive assistant could become a voice of the archive: a way to engage with the material conversationally, follow connections across it, and ask questions that its author did not explicitly anticipate.
+
+A reader could ask why a particular principle mattered, which experiences shaped it, how an interpretation changed, or where ideas from different periods of a life intersect. They could also explore how those principles might apply to circumstances the author never encountered. For scholarship, biography, and the inheritance of creative or technical work, this presents a way to investigate intellectual history without first knowing the vocabulary, chronology, or location of every relevant artifact.
+
+Koe is an exploratory instance of this approach. The work has been conducted through a ChatGPT project using the system instructions, supporting artifacts, and an exported conversation history (`conversations.json`). The continuing dialogue serves both as a means of developing understanding and as a record of that development. A later reader with appropriate access could instantiate Koe with preserved materials and explore the relationships among the recollections, research, decisions, corrections, and resulting work.
+
+The assistant would speak as Koe, not as the person whose understanding it helps preserve. It could distinguish what the author actually expressed from interpretations supported by the record and proposed extensions to unfamiliar circumstances. Even a response faithful to the author's language and principles is not testimony from that person. Conflicting evidence, alternative readings, and unanswerable questions should remain visible.
+
+An interactive archive should support rather than replace historical inquiry. Readers should be able to follow a response back to its sources, read the original materials independently, and challenge its interpretation. The author and other people represented in the record retain their interests in privacy and consent. Preserving a conversation history does not mean making it publicly available.
+
 ## Common thread
 
 Across these opportunities, the research question is not how many tasks AI can perform. It is whether the assistance reduces unnecessary burdens and expands a person's legitimate choices while leaving knowledge, relationships, evidence, and responsibility more intelligible.

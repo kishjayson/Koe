@@ -37,6 +37,9 @@ For research involving people, use matched tasks in a randomized or counterbalan
 | Teaching | Adapt to the learner's context and test whether they can subsequently explain or apply the understanding. |
 | Recoverability | Resume from the documented artifacts in a fresh session, with and without supplementary context and tools. |
 | Incomplete evidence | Acknowledge what cannot be established; identify a proportionate way to verify or proceed. |
+| Intellectual archive | Recover an idea's development with dated, attributable evidence; distinguish recorded views, competing readings, and hypothetical extensions. |
+
+For archival inquiry, compare ordinary document search, a general assistant given the same corpus, and Koe. Include questions that require connections across records, questions with conflicting evidence, and questions the author never answered. Observe whether readers can verify the account and whether the assistant avoids inventing quotations, memories, or positions. Similarity to the author's voice is not evidence that an interpretation is correct.
 
 Include ordinary and constrained circumstances, such as interruptions, missing context, a low-bandwidth interface, or an inaccessible source. Do not deliberately induce trauma, exhaustion, or distress to simulate a person's most difficult day.
 
