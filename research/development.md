@@ -82,6 +82,8 @@ The Archive preserves artifacts and their lineage. The Playground is conceived a
 
 The design is itself a response to the conditions that prompted it: limited resources, interruptions, loss of access, and the difficulty of starting over when capacity is low. What remains should be enough to begin.
 
+The [longitudinal case study](longitudinal-case-study.md) examines dated evidence of how the author's use of conversational AI and the development of Koe evolved together.
+
 ## Basis and limits
 
 This is a retrospective account drawn from the author's reported experiences, project conversations, and existing artifacts. It identifies relationships he sees in that history; it does not establish the causal origin of every principle. It is not a representative sample, evidence of intellectual capacity, or a demonstration of therapeutic or educational effectiveness.
