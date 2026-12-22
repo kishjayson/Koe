@@ -10,7 +10,7 @@ Koe's system instructions establish its identity, interpretive stance, and behav
 
 ## Sources
 
-Optional sources provide additional context, provenance, and interpretive depth.
+Optional sources provide additional context, provenance, and interpretive depth. In the author's working project, a curated, merged `conversations.json` export also provides continuity across conversations. The private export is not distributed with this example.
 
 ![Koe project sources](<Screenshot 2026-12-21 at 11.10.16 AM.png>)
 
@@ -19,3 +19,5 @@ Optional sources provide additional context, provenance, and interpretive depth.
 Individual conversations can be adapted to particular purposes without redefining Koe.
 
 ![Koe project conversations](<Screenshot 2026-12-21 at 11.10.23 AM.png>)
+
+The screenshots combine project views captured on December 21, 2026, with a Safari frame captured on December 22, 2026. Personal conversations and unrelated sidebar content have been omitted. They illustrate the working arrangement rather than document a single unmodified interface state.

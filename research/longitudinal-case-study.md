@@ -93,6 +93,12 @@ Koe is both a subject of this inquiry and an instrument used to conduct it. The 
 
 This makes the archive valuable because it preserves more than finished prose. It can preserve the question that preceded an insight, the distinction the author recognized, the assistant's misunderstanding, the correction that followed, and the language eventually carried forward.
 
+An [illustrated example of Koe in ChatGPT](../examples/README.md) shows this working arrangement after the export cutoff: the system instructions in project settings, optional supporting sources, and conversations adapted to particular purposes. The Words Are Hard conversation assists with expression; the Random conversation handles short, independent questions. Neither requires a different identity for Koe.
+
+The author's working project also receives earlier conversations as a curated, merged `conversations.json` export. Returning the record to the project makes prior understanding available as context for new conversations and subsequent revisions to Koe. The same record thus serves two distinct purposes: continuity in everyday work and evidence for retrospective inquiry. It does not guarantee complete retrieval or accurate interpretation, and supplying it as context does not train the model. The private export is not distributed with the example and is not necessary to instantiate Koe.
+
+The screenshots are illustrative composites prepared after the cutoff, not independent evidence of effectiveness or a record of a single unmodified interface state.
+
 ## What the case suggests
 
 The case provides observable examples of assisted expression, transfer of vocabulary into subsequent tasks, contextual recovery, and human direction of increasingly elaborate work. It also provides the author's reports of gaining orientation, recognizing the relevance of established domains of knowledge, and becoming more able to communicate and share his understanding.
