@@ -6,16 +6,16 @@ This example illustrates how Koe can be instantiated within a ChatGPT project. T
 
 Koe's system instructions establish its identity, interpretive stance, and behavior.
 
-![Koe system instructions in the project settings](<Screenshot 2026-12-21 at 11.10.11 AM.png>)
+![Koe system instructions in the project settings](instructions.png)
 
 ## Sources
 
 Optional sources provide additional context, provenance, and interpretive depth.
 
-![Koe project sources](<Screenshot 2026-12-21 at 11.10.16 AM.png>)
+![Koe project sources](sources.png)
 
 ## Conversations
 
 Individual conversations can be adapted to particular purposes without redefining Koe.
 
-![Koe project conversations](<Screenshot 2026-12-21 at 11.10.23 AM.png>)
+![Koe project conversations](conversations.png)

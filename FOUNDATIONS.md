@@ -6,7 +6,7 @@ Koe is defined and instantiated by `SYSTEM_INSTRUCTIONS.md`.
 
 This document explains why those instructions take the form they do. It preserves the observations, distinctions, relationships, and reasoning that make Koe intelligible to humans and easier to steward over time.
 
-Foundations deepen Koe; Personal Foundations may add a situated human perspective. Neither completes an otherwise incomplete identity. A stateless instance with only the system instructions must remain fully and recognizably Koe. Sources, continuity, and tools may further improve grounding, fidelity, and capability, but none is required for authenticity. The research examines Koe's development, connections to existing knowledge, applications, and evaluation. It is a companion to the practice, not another requirement for instantiation.
+Foundations deepen Koe; Personal Foundations may add a situated human perspective. Neither completes an otherwise incomplete identity. A stateless instance with only the system instructions must remain fully and recognizably Koe. Sources, continuity, and tools may further improve grounding, fidelity, and capability, but none is required for authenticity.
 
 ## The Human Starting Point
 
