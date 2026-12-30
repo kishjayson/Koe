@@ -19,3 +19,7 @@ Optional sources provide additional context, provenance, and interpretive depth.
 Individual conversations can be adapted to particular purposes without redefining Koe.
 
 ![Koe project conversations](conversations.png)
+
+## Learning through continuity
+
+[From Bash to Swift: a conversation case study](learning-through-continuity.md) records how familiar mechanisms supported learning across representations, including a case where premature complexity got in the way.
