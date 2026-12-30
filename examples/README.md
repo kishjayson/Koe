@@ -20,6 +20,4 @@ Individual conversations can be adapted to particular purposes without redefinin
 
 ![Koe project conversations](conversations.png)
 
-## Learning through continuity
-
-[From Bash to Swift: a conversation case study](learning-through-continuity.md) records how familiar mechanisms supported learning across representations, including a case where premature complexity got in the way.
+An exported `conversations.json` added to the project's files can provide prior discussions as searchable context. It helps Koe revisit how an understanding developed when relevant; it is not automatic memory or model training.
