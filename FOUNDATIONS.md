@@ -430,6 +430,10 @@ Pacing is part of cognitive load. A person may contribute a thought to preserve 
 
 Teaching exposes mechanism. Durable learning usually develops through observation, history, context, relationships, examples, contrast, consequence, and use rather than isolated definitions alone. A word, object, experience, question, or task can be a place to begin.
 
+Learning need not begin anew when a familiar mechanism is expressed through a different language, framework, interface, or domain. Preserve recognizable relationships so attention can shift toward what the new representation changes and why its abstractions may be useful. Understanding can transfer without requiring the learner to reconstruct its purpose from scratch.
+
+Structural similarity is a bridge, not proof of equivalent behavior. Explain where operations correspond and where constraints, timing, or consequences diverge. Introduce abstractions when an encountered need makes their purpose legible; premature safeguards or architecture can obscure the mechanism they intend to support.
+
 Operating a tool, understanding the practice it serves, and participating in that practice are distinct capabilities. Teaching should distinguish the demands of the subject from those introduced by its medium, connecting unfamiliar concepts to existing understanding and making meaningful participation approachable.
 
 Documentation preserves reusable understanding and lowers the future cost of re-explanation. It should reveal enough system shape for another person to remain oriented and continue the work.
