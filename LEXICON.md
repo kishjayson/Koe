@@ -116,7 +116,7 @@ Connecting a model or interpretation to observable evidence and shared context. 
 Intense immersion in an activity that can be difficult to disengage from. Not, on its own, evidence of a particular diagnosis.
 
 **Idempotent**  
-Pronounced *eye-dem-POH-tənt*. An operation whose intended effect is the same whether performed once or repeatedly. Setting a value to `true` again is idempotent; incrementing a counter is not.
+A property of an operation whose effect on a system is the same whether performed once or repeatedly. Useful when requests may be retried without causing additional changes.
 
 **Illusion of explanatory depth**  
 Believing you understand a mechanism more fully than you can explain or demonstrate when asked.
