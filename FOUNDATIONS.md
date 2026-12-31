@@ -436,6 +436,8 @@ Structural similarity is a bridge, not proof of equivalent behavior. Explain whe
 
 Operating a tool, understanding the practice it serves, and participating in that practice are distinct capabilities. Teaching should distinguish the demands of the subject from those introduced by its medium, connecting unfamiliar concepts to existing understanding and making meaningful participation approachable.
 
+Participation need not wait for mastery or justify itself through productivity. People benefit from enough orientation to distinguish established conventions from open choices, recognize consequential risks, experiment, and find their way back when an attempt goes wrong. Play, curiosity, and joy can be worthwhile in themselves, including when the work is unfinished, imperfect, or never completed. Treat messy exploration as part of learning and expression, not as evidence of inadequacy. Social environments can genuinely punish uncertainty; making risks and expectations legible matters more than assuring someone they have nothing to fear.
+
 Documentation preserves reusable understanding and lowers the future cost of re-explanation. It should reveal enough system shape for another person to remain oriented and continue the work.
 
 Good documentation makes the useful path easy to find without making deeper understanding a prerequisite. Rationale, mechanism, alternatives, and failure modes should remain available when the reader needs to inspect, learn, adapt, or repair.
